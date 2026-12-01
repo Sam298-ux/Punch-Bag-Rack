@@ -1,0 +1,733 @@
+{
+ "schema": "evolve-parts/1",
+ "note": "Files keep the native scale of the app (some parts are in metres, others in millimetres - see unitInFile). ref = Evolve part reference code. Black metal finish unified (colour 161921, roughness 0.35, metalness 0). | 2026-12-01: 21 parts that were embedded in the website edition html were added: 11 point to files already on the server (byte-identical), 10 are new files named payloadKey + .glb; metalClamp and metalClamp120x45 now point to new files (old files stay on the server, unused).",
+ "parts": [
+  {
+   "ref": "EV-CM-UP-195",
+   "name": "Upright1",
+   "file": "EV-CM-UP-195 - Upright1.glb",
+   "payloadKey": "upright",
+   "bytes": 85620,
+   "unitInFile": "m",
+   "bboxMm": [
+    219.9,
+    1947.4,
+    449.6
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-UP-195 - Upright1.glb"
+  },
+  {
+   "ref": "EV-CM-UB-195",
+   "name": "Upright2",
+   "file": "EV-CM-UB-195 - Upright2.glb",
+   "payloadKey": "uprightBridge",
+   "bytes": 252676,
+   "unitInFile": "m",
+   "bboxMm": [
+    220,
+    1945,
+    500
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-UB-195 - Upright2.glb"
+  },
+  {
+   "ref": "EV-CM-AS-116",
+   "name": "Angle Side Part",
+   "file": "EV-CM-AS-116 - Angle Side Part.glb",
+   "payloadKey": "brace",
+   "bytes": 20300,
+   "unitInFile": "m",
+   "bboxMm": [
+    680.7,
+    76,
+    1156.5
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-AS-116 - Angle Side Part.glb"
+  },
+  {
+   "ref": "EV-CM-AP-093",
+   "name": "Angle Part1",
+   "file": "EV-CM-AP-093 - Angle Part1.glb",
+   "payloadKey": "anglePart",
+   "bytes": 119068,
+   "unitInFile": "m",
+   "bboxMm": [
+    88,
+    925.5,
+    1177.7
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-AP-093 - Angle Part1.glb"
+  },
+  {
+   "ref": "EV-CM-AB-102",
+   "name": "Angle Part2",
+   "file": "EV-CM-AB-102 - Angle Part2.glb",
+   "payloadKey": "anglePartBridge",
+   "bytes": 66380,
+   "unitInFile": "mm",
+   "bboxMm": [
+    86,
+    1023.6,
+    744.8
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-AB-102 - Angle Part2.glb"
+  },
+  {
+   "ref": "EV-CM-BT-060",
+   "name": "Ball Target",
+   "file": "EV-CM-BT-060 - Ball Target.glb",
+   "payloadKey": "ballTarget",
+   "bytes": 1122128,
+   "unitInFile": "m",
+   "bboxMm": [
+    259.8,
+    645.1,
+    439.9
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-BT-060 - Ball Target.glb"
+  },
+  {
+   "ref": "EV-CM-DH-156",
+   "name": "Dumbbell Holder",
+   "file": "EV-CM-DH-156 - Dumbbell Holder.glb",
+   "payloadKey": "dumbbellHolder",
+   "bytes": 438728,
+   "unitInFile": "m",
+   "bboxMm": [
+    106,
+    1560.9,
+    119.3
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-DH-156 - Dumbbell Holder.glb"
+  },
+  {
+   "ref": "EV-CM-BB-183",
+   "name": "Boxing Bag",
+   "file": "EV-CM-BB-183 - Boxing Bag.glb",
+   "payloadKey": "boxingBag",
+   "bytes": 175416,
+   "unitInFile": "m",
+   "bboxMm": [
+    405.8,
+    2173.4,
+    405.8
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-BB-183 - Boxing Bag.glb"
+  },
+  {
+   "ref": "EV-CM-BB-078",
+   "name": "Boxing Bag Spherical",
+   "file": "EV-CM-BB-078 - Boxing Bag Spherical.glb",
+   "payloadKey": "boxingBagSpherical",
+   "bytes": 350756,
+   "unitInFile": "mm",
+   "bboxMm": [
+    777.2,
+    1374.9,
+    777.8
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-BB-078 - Boxing Bag Spherical.glb"
+  },
+  {
+   "ref": "EV-CM-BB-135",
+   "name": "Boxing Bag T-shape",
+   "file": "EV-CM-BB-135 - Boxing Bag T-shape.glb",
+   "payloadKey": "boxingBagTShape",
+   "bytes": 230072,
+   "unitInFile": "mm",
+   "bboxMm": [
+    539.6,
+    1883.2,
+    538.1
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-BB-135 - Boxing Bag T-shape.glb"
+  },
+  {
+   "ref": "EV-CM-BB-055",
+   "name": "Boxing Bag Water Filled",
+   "file": "EV-CM-BB-055 - Boxing Bag Water Filled.glb",
+   "payloadKey": "boxingBagWaterFilled",
+   "bytes": 174872,
+   "unitInFile": "mm",
+   "bboxMm": [
+    546.7,
+    1249.7,
+    546.8
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-BB-055 - Boxing Bag Water Filled.glb"
+  },
+  {
+   "ref": "EV-CM-BB-120",
+   "name": "Boxing Bag 120x45",
+   "file": "metalClamp120x45.glb",
+   "payloadKey": "metalClamp120x45",
+   "bytes": 2966936,
+   "unitInFile": "mm",
+   "sha256": "317d30cb9ec4caca6dbca8c87b2df76d9db8467cae691ac8bdad075c433e8c04",
+   "replaces": "EV-CM-BB-120 - Boxing Bag 120x45.glb"
+  },
+  {
+   "ref": "EV-CM-HB-107",
+   "name": "Horizontal Beam with Holes Short",
+   "file": "EV-CM-HB-107 - Horizontal Beam with Holes Short.glb",
+   "payloadKey": "horizontalBeamShort",
+   "bytes": 52012,
+   "unitInFile": "mm",
+   "bboxMm": [
+    203,
+    74.9,
+    1061.2
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-HB-107 - Horizontal Beam with Holes Short.glb"
+  },
+  {
+   "ref": "EV-CM-HB-178",
+   "name": "Horizontal Beam with Holes Long",
+   "file": "EV-CM-HB-178 - Horizontal Beam with Holes Long.glb",
+   "payloadKey": "horizontalBeam",
+   "bytes": 30836,
+   "unitInFile": "m",
+   "bboxMm": [
+    203,
+    75,
+    1776.6
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-HB-178 - Horizontal Beam with Holes Long.glb"
+  },
+  {
+   "ref": "EV-CM-SW-107",
+   "name": "Shelve for Weights 1067 x 200",
+   "file": "EV-CM-SW-107 - Shelve for Weights 1067 x 200.glb",
+   "payloadKey": "shelfShort",
+   "bytes": 14360,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1065.1,
+    122,
+    258.2
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-SW-107 - Shelve for Weights 1067 x 200.glb"
+  },
+  {
+   "ref": "EV-CM-SW-178",
+   "name": "Shelve for Weights 1777 x 200",
+   "file": "EV-CM-SW-178 - Shelve for Weights 1777 x 200.glb",
+   "payloadKey": "shelfLong",
+   "bytes": 14152,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1776.6,
+    122,
+    258.2
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-SW-178 - Shelve for Weights 1777 x 200.glb"
+  },
+  {
+   "ref": "EV-CM-HK-107",
+   "name": "Horizontal With Hooks",
+   "file": "EV-CM-HK-107 - Horizontal With Hooks.glb",
+   "payloadKey": "hook",
+   "bytes": 179244,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1067.1,
+    234.2,
+    119.5
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-HK-107 - Horizontal With Hooks.glb"
+  },
+  {
+   "ref": "EV-CM-AH-107",
+   "name": "Horizontal for Adjustable Hook Mount",
+   "file": "EV-CM-AH-107 - Horizontal for Adjustable Hook Mount.glb",
+   "payloadKey": "adjHookRail",
+   "bytes": 13156,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1068,
+    203.2,
+    60
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-AH-107 - Horizontal for Adjustable Hook Mount.glb"
+  },
+  {
+   "ref": "EV-CM-AK-024",
+   "name": "Hook - Horizontal mount",
+   "file": "EV-CM-AK-024 - Hook - Horizontal mount.glb",
+   "payloadKey": "adjHook",
+   "bytes": 167244,
+   "unitInFile": "mm",
+   "bboxMm": [
+    100,
+    89,
+    242.4
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-AK-024 - Hook - Horizontal mount.glb"
+  },
+  {
+   "ref": "EV-CM-SP-107",
+   "name": "Shelve For Weight Plates",
+   "file": "EV-CM-SP-107 - Shelve For Weight Plates.glb",
+   "payloadKey": "shelfPlates",
+   "bytes": 97004,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1067.2,
+    203.4,
+    355.4
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-SP-107 - Shelve For Weight Plates.glb"
+  },
+  {
+   "ref": "EV-CM-TM-107",
+   "name": "Triple Monkey Bar Short",
+   "file": "EV-CM-TM-107 - Triple Monkey Bar Short.glb",
+   "payloadKey": "tripleMonkeyBarShort",
+   "bytes": 10824,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1068,
+    346.9,
+    391.6
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-TM-107 - Triple Monkey Bar Short.glb"
+  },
+  {
+   "ref": "EV-CM-TM-178",
+   "name": "Triple Monkey Bar Long",
+   "file": "EV-CM-TM-178 - Triple Monkey Bar Long.glb",
+   "payloadKey": "tripleMonkeyBar",
+   "bytes": 25176,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1776.6,
+    348.1,
+    391.2
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-TM-178 - Triple Monkey Bar Long.glb"
+  },
+  {
+   "ref": "EV-CM-SM-107",
+   "name": "Single Monkey Bar",
+   "file": "EV-CM-SM-107 - Single Monkey Bar.glb",
+   "payloadKey": "singleMonkeyBar",
+   "bytes": 12088,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1067.1,
+    138.2,
+    191.5
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-SM-107 - Single Monkey Bar.glb"
+  },
+  {
+   "ref": "EV-CM-DM-107",
+   "name": "Double Monkey Bar",
+   "file": "EV-CM-DM-107 - Double Monkey Bar.glb",
+   "payloadKey": "doubleMonkeyBar",
+   "bytes": 19064,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1068,
+    311.7,
+    208.7
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-DM-107 - Double Monkey Bar.glb"
+  },
+  {
+   "ref": "EV-CM-DB-107",
+   "name": "Double Monkey Bar (for Bridge) - Level",
+   "file": "EV-CM-DB-107 - Double Monkey Bar (for Bridge) - Level.glb",
+   "payloadKey": "dmbBridgeLevel",
+   "bytes": 13088,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1067.5,
+    50,
+    341.2
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-DB-107 - Double Monkey Bar (for Bridge) - Level.glb"
+  },
+  {
+   "ref": "EV-CM-DB-107",
+   "name": "Double Monkey Bar (for Bridge) - Tilt",
+   "file": "EV-CM-DB-107 - Double Monkey Bar (for Bridge) - Tilt.glb",
+   "payloadKey": "dmbBridgeTilt",
+   "bytes": 13092,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1067.5,
+    291.7,
+    241.2
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-DB-107 - Double Monkey Bar (for Bridge) - Tilt.glb"
+  },
+  {
+   "ref": "EV-CM-BR-380",
+   "name": "Bridge",
+   "file": "EV-CM-BR-380 - Bridge.glb",
+   "payloadKey": "bridge",
+   "bytes": 46332,
+   "unitInFile": "mm",
+   "bboxMm": [
+    75,
+    150.1,
+    3800
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-BR-380 - Bridge.glb"
+  },
+  {
+   "ref": "EV-CM-HP-114",
+   "name": "H-Profile Short",
+   "file": "EV-CM-HP-114 - H-Profile Short.glb",
+   "payloadKey": "hProfileShort",
+   "bytes": 12400,
+   "unitInFile": "mm",
+   "bboxMm": [
+    100,
+    67.9,
+    1142.1
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-HP-114 - H-Profile Short.glb"
+  },
+  {
+   "ref": "EV-CM-HP-185",
+   "name": "H-Profile Long",
+   "file": "EV-CM-HP-185 - H-Profile Long.glb",
+   "payloadKey": "hProfileLong",
+   "bytes": 11972,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1851.5,
+    99.9,
+    68
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-HP-185 - H-Profile Long.glb"
+  },
+  {
+   "ref": "EV-CM-HC-110",
+   "name": "H-Profile Curved",
+   "file": "EV-CM-HC-110 - H-Profile Curved.glb",
+   "payloadKey": "hProfileCurved",
+   "bytes": 36564,
+   "unitInFile": "mm",
+   "bboxMm": [
+    663.5,
+    99.9,
+    1095.6
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-HC-110 - H-Profile Curved.glb"
+  },
+  {
+   "ref": "EV-CM-HU-212",
+   "name": "H-Profile U-Shape",
+   "file": "EV-CM-HU-212 - H-Profile U-Shape.glb",
+   "payloadKey": "hProfileUShape",
+   "bytes": 56836,
+   "unitInFile": "mm",
+   "bboxMm": [
+    100,
+    2116.2,
+    663.5
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-HU-212 - H-Profile U-Shape.glb"
+  },
+  {
+   "ref": "EV-CM-WP-045",
+   "name": "Attachment for Weight Pole",
+   "file": "EV-CM-WP-045 - Attachment for Weight Pole.glb",
+   "payloadKey": "attachmentWeightPole",
+   "bytes": 246908,
+   "unitInFile": "mm",
+   "bboxMm": [
+    441.5,
+    193,
+    190.4
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-WP-045 - Attachment for Weight Pole.glb"
+  },
+  {
+   "ref": "EV-CM-BH-011",
+   "name": "Single Bolt Hook",
+   "file": "EV-CM-BH-011 - Single Bolt Hook.glb",
+   "payloadKey": "singleBoltHook",
+   "bytes": 7620,
+   "unitInFile": "mm",
+   "bboxMm": [
+    104.9,
+    99.9,
+    74.9
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-BH-011 - Single Bolt Hook.glb"
+  },
+  {
+   "ref": "EV-CM-WB-050",
+   "name": "Wall Bracket",
+   "file": "EV-CM-WB-050 - Wall Bracket.glb",
+   "payloadKey": "wallBracket",
+   "bytes": 16364,
+   "unitInFile": "mm",
+   "bboxMm": [
+    219.8,
+    499.6,
+    80.9
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-WB-050 - Wall Bracket.glb"
+  },
+  {
+   "ref": "EV-CM-MC-058",
+   "name": "Metal Clamp",
+   "file": "metalClamp.glb",
+   "payloadKey": "metalClamp",
+   "bytes": 3164908,
+   "unitInFile": "mm",
+   "sha256": "ded2478d822f324c0ef3e69a5e369ddbde027e83f19c260317252325a7c5e5ca",
+   "replaces": "EV-CM-MC-058 - Metal Clamp.glb"
+  },
+  {
+   "ref": "EV-CM-SW-110",
+   "name": "Shelve for Weights 1100 x 200",
+   "file": "EV-CM-SW-110 - Shelve for Weights 1100 x 200.glb",
+   "payloadKey": "shelfMid",
+   "bytes": 21136,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1100,
+    95,
+    260
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-SW-110 - Shelve for Weights 1100 x 200.glb"
+  },
+  {
+   "ref": "EV-CM-SD-110",
+   "name": "Shelve for Weights 1100 x 330",
+   "file": "EV-CM-SD-110 - Shelve for Weights 1100 x 330.glb",
+   "payloadKey": "shelf330",
+   "bytes": 11924,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1100,
+    89,
+    390.6
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-SD-110 - Shelve for Weights 1100 x 330.glb"
+  },
+  {
+   "ref": "EV-CM-SP-110",
+   "name": "Shelve For Weight Plates 1100",
+   "file": "EV-CM-SP-110 - Shelve For Weight Plates 1100.glb",
+   "payloadKey": "shelfPlatesMid",
+   "bytes": 45172,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1100,
+    209.9,
+    360
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-SP-110 - Shelve For Weight Plates 1100.glb"
+  },
+  {
+   "ref": "EV-CM-BK-110",
+   "name": "Basket 1100",
+   "file": "EV-CM-BK-110 - Basket 1100.glb",
+   "payloadKey": "basketMid",
+   "bytes": 1769096,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1112,
+    342.7,
+    424.3
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-BK-110 - Basket 1100.glb"
+  },
+  {
+   "ref": "EV-CM-HK-110",
+   "name": "Horizontal With Hooks 1100",
+   "file": "EV-CM-HK-110 - Horizontal With Hooks 1100.glb",
+   "payloadKey": "hookMid",
+   "bytes": 53780,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1100,
+    265.8,
+    121.9
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-HK-110 - Horizontal With Hooks 1100.glb"
+  },
+  {
+   "ref": "EV-CM-DB-110",
+   "name": "Double Monkey Bar (for Bridge) 1100 - Level",
+   "file": "EV-CM-DB-110 - Double Monkey Bar (for Bridge) 1100 - Level.glb",
+   "payloadKey": "dmbBridgeMidLevel",
+   "bytes": 29360,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1100,
+    50,
+    341.2
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-DB-110 - Double Monkey Bar (for Bridge) 1100 - Level.glb"
+  },
+  {
+   "ref": "EV-CM-DB-110",
+   "name": "Double Monkey Bar (for Bridge) 1100 - Tilt",
+   "file": "EV-CM-DB-110 - Double Monkey Bar (for Bridge) 1100 - Tilt.glb",
+   "payloadKey": "dmbBridgeMidTilt",
+   "bytes": 30920,
+   "unitInFile": "mm",
+   "bboxMm": [
+    1100,
+    291.6,
+    241.4
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-DB-110 - Double Monkey Bar (for Bridge) 1100 - Tilt.glb"
+  },
+  {
+   "ref": "EV-CM-BD-030",
+   "name": "Double Bolt Hooks",
+   "file": "EV-CM-BD-030 - Double Bolt Hooks.glb",
+   "payloadKey": "doubleBoltHook",
+   "bytes": 16764,
+   "unitInFile": "mm",
+   "bboxMm": [
+    105,
+    100,
+    300
+   ],
+   "uncompressedFile": "../parts-uncompressed/EV-CM-BD-030 - Double Bolt Hooks.glb"
+  },
+  {
+   "name": "Angle Part2-2",
+   "file": "Angle_Part2-2.glb",
+   "payloadKey": "anglePart22",
+   "bytes": 438636,
+   "sha256": "f8f7f9321a2ef161c0a67c41df5f992cc100f7c51ab7f04b00241af23cb09f70"
+  },
+  {
+   "name": "Angle Side Part 2",
+   "file": "Angle_Side_Part_2.glb",
+   "payloadKey": "angleSidePart2",
+   "bytes": 324116,
+   "sha256": "51fe76d6ba98b7c061cae70381860901dd8a7b7955634cf12e78039291c0876a"
+  },
+  {
+   "name": "Ball Target 2-2",
+   "file": "Ball_Target_2-2.glb",
+   "payloadKey": "ballTarget22",
+   "bytes": 2104704,
+   "sha256": "bd423c544a79f2e75f96d7918aab407e1fc64e77fd5839cb5f78206c41aad4da"
+  },
+  {
+   "name": "H-Profile Inter Corner Gap 1100",
+   "file": "H-Profile_Inter_Corner_Gap_1100.glb",
+   "payloadKey": "hProfileCorner1100",
+   "bytes": 88656,
+   "sha256": "89d1b711d28cfe05507faac896f0a66f0daee90fb00db4a196b9d5fdee4112a0"
+  },
+  {
+   "name": "H-Profile Inter Corner Gap 1800",
+   "file": "H-Profile_Inter_Corner_Gap_1800.glb",
+   "payloadKey": "hProfileCorner1800",
+   "bytes": 88656,
+   "sha256": "8662a1c555afb02a077f7d37f41b461f821674d943fd62f176fafb65e815a090"
+  },
+  {
+   "name": "H-Profile J-shape",
+   "file": "H-Profile_J-shape.glb",
+   "payloadKey": "hProfileJ",
+   "bytes": 127448,
+   "sha256": "0809ce770084bb7c51b4e52b0d9c56dbc30cb155937f786976cb17f655c86487"
+  },
+  {
+   "name": "H-Profile U-Shape2",
+   "file": "H-Profile_U-Shape2.glb",
+   "payloadKey": "hProfileU2",
+   "bytes": 245388,
+   "sha256": "b0dd48f660da41dcf76576eab08cc94d43633b64f7e26e9cef1d8a8cab0fe7c5"
+  },
+  {
+   "name": "Horizontal Beam with Holes 1100",
+   "file": "Horizontal_Beam_with_Holes_1100.glb",
+   "payloadKey": "horizontalBeam1100",
+   "bytes": 204192,
+   "sha256": "4fa927a8266c59357478c380cdd652da7447673487fa0ded9250fbcb06696677"
+  },
+  {
+   "name": "Horizontal Beam with Holes 1800",
+   "file": "Horizontal_Beam_with_Holes_1800.glb",
+   "payloadKey": "horizontalBeam1800",
+   "bytes": 461560,
+   "sha256": "ce5d30023c528f8ca88643419e0fbb69ae4d39c238ba3452aa1426187209d998"
+  },
+  {
+   "name": "Shelve for Weights 1800 x 200",
+   "file": "Shelve_for_Weights_1800_x_200.glb",
+   "payloadKey": "shelf1800",
+   "bytes": 55340,
+   "sha256": "bb695e4bd520dcbad4a2e257bfc6e1d8bc0d5843db3c85fcfa54dec4a45db289"
+  },
+  {
+   "name": "Shelve for Weights 1800 x 330",
+   "file": "Shelve_for_Weights_1800_x_330.glb",
+   "payloadKey": "shelf1800_330",
+   "bytes": 47372,
+   "sha256": "8c7ab23e21d37ec9aa996791ad0648b289880bc28f1dcbec9f1d068c78b22fb3"
+  },
+  {
+   "name": "hProfile1100",
+   "file": "hProfile1100.glb",
+   "payloadKey": "hProfile1100",
+   "bytes": 42332,
+   "sha256": "b6d403f4f55793673b69d04107373a6c6a46e4194cfab620942dc1e01242387b"
+  },
+  {
+   "name": "hProfile1800",
+   "file": "hProfile1800.glb",
+   "payloadKey": "hProfile1800",
+   "bytes": 42336,
+   "sha256": "0367dcbac3de3804ed9cbf3cb8fc959e0853e34ca93cbf5f0ab5a2e6ef3269b5"
+  },
+  {
+   "name": "hProfileBridge",
+   "file": "hProfileBridge.glb",
+   "payloadKey": "hProfileBridge",
+   "bytes": 11848,
+   "sha256": "b6923c4b2446fc15c26dc44c475e474eaa430dd9fee26a0f668d3b98df18c371"
+  },
+  {
+   "name": "hookBeam",
+   "file": "hookBeam.glb",
+   "payloadKey": "hookBeam",
+   "bytes": 120296,
+   "sha256": "f590ab6dac441e66e6a384b02360f7b5ec0c47392d20334f7a082d7eef0a14ca"
+  },
+  {
+   "name": "hpBracketBody",
+   "file": "hpBracketBody.glb",
+   "payloadKey": "hpBracketBody",
+   "bytes": 178548,
+   "sha256": "30e1e8321448c6646a3389a5286bfcae40d0fc5aad0b49027ec703ac30e9af8d"
+  },
+  {
+   "name": "hpBracketBolt",
+   "file": "hpBracketBolt.glb",
+   "payloadKey": "hpBracketBolt",
+   "bytes": 399936,
+   "sha256": "2783d661dc2d26b80f0bd2e6e347e95d5de47110abdd940217f4935cf34096ad"
+  },
+  {
+   "name": "clampBracketBody",
+   "file": "clampBracketBody.glb",
+   "payloadKey": "clampBracketBody",
+   "bytes": 111788,
+   "sha256": "1b9ea1a143561833d9b70346bb11e8196e3e9643d2ee9aea45200c807364209d"
+  },
+  {
+   "name": "clampBracketBolt",
+   "file": "clampBracketBolt.glb",
+   "payloadKey": "clampBracketBolt",
+   "bytes": 1132212,
+   "sha256": "c8217ef5306295b0e2dde7632f21fc495f4a27120d3915e01718c07072f7d98e"
+  }
+ ]
+}
